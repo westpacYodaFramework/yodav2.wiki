@@ -12,6 +12,5 @@ yo da:component
 ------------------
 
 Created by 
-
 Bastien Cabirou
 b.cabirou@gmail.com
