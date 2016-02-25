@@ -8,6 +8,10 @@ https://nodejs.org/en/
 npm install -g yo
 ```
 
+## Get Yoda
+
+Clone from https://github.com/the-working-party/generator-da choosing branch yoda2
+
 ## Link the generator
 
 Into the generator directory
