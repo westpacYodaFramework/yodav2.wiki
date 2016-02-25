@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Install Nodejs
 
 https://nodejs.org/en/
